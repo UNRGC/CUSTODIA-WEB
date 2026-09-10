@@ -1,0 +1,433 @@
+/* 1. Contenedor Base */
+.ficha-body {
+    background: #eaf2f5;
+}
+
+.ficha-body .hero,
+.ficha-body .ft-main,
+footer {
+    margin: 0 auto;
+    position: relative;
+}
+
+/* 2. Sobreescrituras del Header (.hero) para vista web */
+.ficha-body .hero {
+    padding: 48px 0 36px;
+}
+
+.ficha-body .hero h1 {
+    font-size: 3rem;
+    margin: 12px 0 16px;
+}
+
+.ft-hero-wrap {
+    position: relative;
+    z-index: 2;
+}
+
+/* 3. Contenido (Main) vista web */
+.ft-main {
+    background: #ffffff;
+    padding: 36px 0;
+}
+
+.ft-intro {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin-bottom: 32px;
+    max-width: 70ch;
+    line-height: 1.5;
+}
+
+.ft-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.ft-subtitle {
+    margin-bottom: 24px;
+}
+
+/* 4. Grid de Características vista web */
+.ft-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 32px;
+}
+
+.ft-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ft-feature {
+    display: flex;
+    gap: 14px;
+    page-break-inside: avoid;
+}
+
+.ft-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: var(--paper-2);
+    color: var(--blue-deep);
+    border-radius: 8px;
+}
+
+.ft-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.ft-feature-title {
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--ink);
+    margin-bottom: 2px;
+    line-height: 1.2;
+}
+
+.ft-feature-text {
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.4;
+}
+
+/* 5. Banda (Resumen destacado) vista web */
+.ft-band {
+    margin: 32px 0;
+    padding: 24px;
+    background: var(--paper-2);
+    border-radius: 8px;
+    border-left: 4px solid var(--teal);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    page-break-inside: avoid;
+}
+
+.ft-band h3 {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+}
+
+.ft-band ul {
+    list-style: none;
+}
+
+.ft-band li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.ft-band li::before {
+    content: "•";
+    color: var(--teal-deep);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    font-size: 1.2rem;
+    line-height: 1.1;
+}
+
+/* 6. Flujo (Pasos) vista web */
+.ft-flow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 32px 0 0;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    page-break-inside: avoid;
+}
+
+.ft-step {
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+    flex: 1;
+    padding: 0 12px;
+}
+
+.ft-arrow {
+    width: 20px;
+    height: 20px;
+    background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M12 5l7 7-7 7" stroke="%233aab97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat center;
+    background-size: contain;
+    flex-shrink: 0;
+}
+
+/* 7. Fila de contacto en el Footer vista web */
+.ft-footer-contact {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 16px 0;
+}
+
+.ft-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: rgba(246, 249, 251, 0.9);
+}
+
+.ft-contact-item svg {
+    width: 16px;
+    height: 16px;
+    color: var(--teal);
+}
+
+/* ========================================================= */
+/* 8. RENDERIZADO ESTRICTO PARA 1 SOLA HOJA TAMAÑO CARTA     */
+/* ========================================================= */
+@media print {
+    @page {
+        margin: 0;
+        size: letter;
+    }
+
+    html {
+        font-size: 13px !important;
+    }
+
+    .ficha-body {
+        background: transparent !important;
+    }
+
+    .ficha-body .hero,
+    .ficha-body .ft-main,
+    footer {
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .wrap {
+        padding: 0 32px !important;
+    }
+
+    /* HERO */
+    .ficha-body .hero {
+        padding: 24px 0 20px !important;
+    }
+
+    .ficha-body .hero h1 {
+        font-size: 2.2rem !important;
+        margin: 4px 0 8px !important;
+    }
+
+    .hero p {
+        margin-bottom: 12px !important;
+        font-size: 0.95rem !important;
+        line-height: 1.3 !important;
+    }
+
+    .ft-hero-meta {
+        margin-bottom: 0 !important;
+    }
+
+    /* MAIN */
+    .ft-main {
+        padding: 20px 0 !important;
+    }
+
+    .ft-intro {
+        margin-bottom: 20px !important;
+        font-size: 0.95rem !important;
+        line-height: 1.4 !important;
+    }
+
+    .ft-title {
+        font-size: 1.4rem !important;
+        margin-bottom: 2px !important;
+    }
+
+    .ft-subtitle {
+        margin-bottom: 16px !important;
+        font-size: 0.9rem !important;
+    }
+
+    /* GRID */
+    .ft-grid {
+        gap: 13px 24px !important;
+    }
+
+    .ft-col {
+        gap: 13px !important;
+    }
+
+    .ft-feature {
+        gap: 12px !important;
+    }
+
+    .ft-icon {
+        width: 32px !important;
+        height: 32px !important;
+        border-radius: 6px !important;
+    }
+
+    .ft-icon svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    .ft-feature-title {
+        font-size: 0.95rem !important;
+        margin-bottom: 2px !important;
+    }
+
+    .ft-feature-text {
+        font-size: 0.85rem !important;
+        line-height: 1.3 !important;
+    }
+
+    /* BANDA */
+    .ft-band {
+        margin: 17px 0 !important;
+        padding: 16px !important;
+        gap: 20px !important;
+    }
+
+    .ft-band h3 {
+        font-size: 0.95rem !important;
+        margin-bottom: 8px !important;
+    }
+
+    .ft-band li {
+        margin-bottom: 4px !important;
+        font-size: 0.85rem !important;
+        line-height: 1.3 !important;
+    }
+
+    /* FLUJO */
+    .ft-flow {
+        margin: 17px 0 0 !important;
+        padding: 12px !important;
+    }
+
+    .ft-step {
+        font-size: 0.85rem !important;
+        padding: 0 12px !important;
+    }
+
+    /* FOOTER */
+    footer {
+        padding: 20px 0 16px !important;
+    }
+
+    footer .brand svg {
+        width: 24px !important;
+        height: 24px !important;
+    }
+
+    footer p {
+        font-size: 0.8rem !important;
+        margin-top: 4px !important;
+    }
+
+    .ft-footer-contact {
+        margin: 12px 0 8px !important;
+        gap: 16px !important;
+    }
+
+    .ft-contact-item {
+        font-size: 0.8rem !important;
+    }
+}
+
+@media print {
+    html,
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        height: 100% !important;
+    }
+
+    .ficha-body {
+        min-height: 11in !important;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .ficha-body .ft-main {
+        flex: 1 0 auto !important;
+    }
+
+    .ficha-body footer {
+        margin-top: auto !important;
+    }
+}
+
+@media print {
+    html {
+        font-size: 13px !important;
+    }
+
+    .ficha-body .hero h1 {
+        font-size: 2.35rem !important;
+    }
+
+    .hero p {
+        font-size: 1rem !important;
+        line-height: 1.35 !important;
+    }
+
+    .ft-intro {
+        font-size: 1rem !important;
+        line-height: 1.4 !important;
+    }
+
+    .ft-title {
+        font-size: 1.5rem !important;
+    }
+
+    .ft-subtitle {
+        font-size: 0.95rem !important;
+    }
+
+    .ft-feature-title {
+        font-size: 1rem !important;
+    }
+
+    .ft-feature-text {
+        font-size: 0.9rem !important;
+        line-height: 1.35 !important;
+    }
+
+    .ft-band h3 {
+        font-size: 1rem !important;
+    }
+
+    .ft-band li {
+        font-size: 0.9rem !important;
+        line-height: 1.35 !important;
+    }
+
+    .ft-step {
+        font-size: 0.9rem !important;
+    }
+
+    .ft-contact-item {
+        font-size: 0.85rem !important;
+    }
+}
