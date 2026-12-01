@@ -73,82 +73,6 @@ section {
     margin-bottom: 24px;
 }
 
-.shot {
-    display: none;
-    width: 100%;
-    margin-bottom: 24px;
-    border-radius: 8px;
-    box-shadow: 0 1px 2px rgba(21, 34, 56, 0.04);
-}
-
-figure.shot {
-    position: relative;
-    min-height: 260px;
-    overflow: hidden;
-    padding: 34px;
-    border: 1px solid var(--line);
-    background: linear-gradient(135deg, #ffffff 0%, #edf5f7 58%, #dfeef2 100%);
-}
-
-figure.shot::before {
-    content: "";
-    position: absolute;
-    right: 28px;
-    top: 28px;
-    width: min(320px, 42%);
-    height: calc(100% - 56px);
-    border: 1px solid rgba(21, 34, 56, 0.12);
-    border-radius: 8px;
-    background: linear-gradient(90deg, rgba(74, 127, 199, 0.12) 0 24%, transparent 24%),
-    repeating-linear-gradient(0deg, #fff 0 28px, #eef4f6 28px 29px);
-    box-shadow: 0 12px 36px rgba(21, 34, 56, 0.08);
-}
-
-figure.shot::after {
-    content: "";
-    position: absolute;
-    right: 52px;
-    bottom: 52px;
-    width: 92px;
-    height: 34px;
-    border-radius: 100px;
-    background: linear-gradient(100deg, var(--blue), var(--teal));
-}
-
-figure.shot .tag {
-    display: inline-flex;
-    margin-bottom: 18px;
-    padding: 4px 10px;
-    border-radius: 100px;
-    background: rgba(99, 205, 185, 0.16);
-    color: var(--teal-deep);
-    font-family: "Outfit", sans-serif;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-}
-
-figure.shot p {
-    position: relative;
-    z-index: 1;
-    max-width: 36ch;
-    margin-bottom: 8px;
-    font-family: "Outfit", sans-serif;
-    font-size: 1.35rem;
-    font-weight: 700;
-    line-height: 1.15;
-}
-
-figure.shot small {
-    position: relative;
-    z-index: 1;
-    display: block;
-    max-width: 46ch;
-    color: var(--muted);
-    font-size: 0.92rem;
-}
-
 ol.ledger {
     list-style: none;
     counter-reset: step;
@@ -294,24 +218,6 @@ details p {
         right: -110px;
         width: 300px;
         height: 300px;
-    }
-
-    figure.shot {
-        min-height: 300px;
-        padding: 24px;
-    }
-
-    figure.shot::before {
-        right: 24px;
-        top: auto;
-        bottom: 24px;
-        width: calc(100% - 48px);
-        height: 116px;
-    }
-
-    figure.shot::after {
-        right: 44px;
-        bottom: 44px;
     }
 
     .grid {

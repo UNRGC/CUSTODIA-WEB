@@ -236,7 +236,7 @@
         </defs>
     </svg>
     <div class="wrap">
-        <div class="eyebrow">Guía de usuario · Custodia 1.7 · by Mercasoft</div>
+        <div class="eyebrow">Guía de usuario · Custodia 1.9 · by Mercasoft</div>
         <h1>Tus respaldos, <em>bajo llave</em> y sin complicarte.</h1>
         <p>Custodia guarda copias de seguridad de tus bases de datos de forma automática, las protege y las envía a la
             nube. Esta guía te muestra cómo usarla, paso a paso.</p>
@@ -317,12 +317,11 @@
 
         <div class="note"><strong>¿Cambias de computadora?</strong> Usa <strong>Quitar licencia</strong> en el equipo
             actual para liberar la activación y poder validarla en el nuevo equipo. Si ves el mensaje <strong>"Se
-                alcanzó el límite de activaciones"</strong>, libera otro equipo de esa forma o contacta a soporte.
+                alcanzó el límite de activaciones"</strong>, libera otro equipo de esa forma o contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.
         </div>
 
         <div class="note"><strong>Aviso de vencimiento:</strong> al abrir Custodia recibirás una notificación si a tu
-            licencia le quedan 30 días o menos. El aviso aumenta de importancia al entrar en los últimos 15 y 7 días, y
-            también indica si vence hoy o mañana.
+            licencia le quedan 30 días o menos. El aviso aumenta de importancia al entrar en los últimos 15 y 7 días, y también indica si vence hoy o mañana. Además, Custodia envía un correo a los destinatarios de Configuración cuando faltan 30, 7 y 1 día para el vencimiento, y te avisa si los respaldos automáticos se detienen por un problema con la licencia o si el equipo lleva varios días sin poder validarla en línea.
         </div>
     </div>
 </section>
@@ -340,8 +339,6 @@
         <p class="section-intro intro-lg">Con tu licencia ya activa, esto es todo lo que necesitas configurar la primera
             vez. Toma unos minutos y solo se hace una vez.</p>
 
-        <img class="shot" src="img/1.png" alt="Pantalla de Inicio de Custodia mostrando el menú del lado izquierdo"/>
-
         <ol class="ledger">
             <li>
                 <h3>Abre Custodia</h3>
@@ -353,13 +350,11 @@
             <li>
                 <h3>Conecta tu servidor</h3>
                 <p>Ve a <strong>Configuración</strong> y escribe los datos de conexión que te dio tu administrador
-                    (servidor, usuario y contraseña). Presiona <strong>Probar conexión</strong>: si aparece en verde,
-                    todo está listo.</p>
+                    (servidor, usuario y contraseña). Presiona <strong>Probar conexión</strong>: si aparece en verde, todo está listo. Los puertos ya traen valores habituales y la <strong>instancia</strong> puede quedar vacía si no la conoces; cámbialos solo si tu administrador te lo indica.</p>
             </li>
             <li>
                 <h3>Elige dónde guardar los respaldos</h3>
-                <p>En la misma pantalla de Configuración, selecciona las carpetas donde quieres que se guarden las
-                    copias. Si no sabes cuáles usar, deja las que vienen por defecto.</p>
+                <p>En la misma pantalla de Configuración, selecciona las carpetas donde quieres que se guarden las copias (respaldos ZIP, SQL, ADD y, si usas Factura Electrónica, su carpeta de datos). Si no sabes cuáles usar, deja las que vienen por defecto. Al terminar presiona <strong>Guardar</strong>: si sales de Configuración con cambios sin guardar, Custodia te lo advierte.</p>
             </li>
             <li>
                 <h3>Guarda tu clave</h3>
@@ -373,8 +368,6 @@
             clic en <strong>Historial</strong> para poder acceder a tus respaldos anteriores ya que los respaldos
             siguientes se cifran con la nueva clave.
         </div>
-
-        <img class="shot" src="img/2.png" alt="Pantalla de Inicio de Custodia mostrando el menú del lado izquierdo"/>
 
         <div class="note"><strong>Importante:</strong> sin la clave de cifrado no se pueden recuperar los respaldos.
             Guárdala como guardarías la llave de una caja fuerte.
@@ -412,8 +405,6 @@
             </li>
         </ol>
 
-        <figure class="shot"></figure>
-
         <div class="note"><strong>Tip:</strong> puedes calcular el espacio necesario para los respaldos en la nube con
             la opción de <strong>Calcular</strong> en el inicio o en la sección de empresas; también puedes elegir el
             número de copias que deseas mantener. Si una subida a la nube falla (por ejemplo, sin internet), no te
@@ -434,9 +425,7 @@
         </div>
         <p class="section-intro">En la sección <strong>Empresas</strong> aparece la lista de todas las empresas que
             Custodia encontró en tu servidor. Activa el interruptor <strong>Automático</strong> de las que quieras
-            incluir en los respaldos programados; las demás no se respaldan automáticamente.</p>
-
-        <figure class="shot"></figure>
+            incluir en los respaldos programados; las demás no se respaldan automáticamente. Cada empresa indica su <strong>Sistema</strong> (Contabilidad y Bancos, Nóminas, Comercial Premium o Factura Electrónica) con su propio color, y puedes filtrar la lista por sistema. Haz <strong>doble clic</strong> en una fila para ver su detalle: tamaño, empresas relacionadas, ruta de respaldo y las acciones de respaldar, restaurar y personalizar horario.</p>
 
         <div class="grid">
             <div class="card">
@@ -450,7 +439,12 @@
                 <h3>Empieza por las clave</h3>
                 <p>Si tienes muchas empresas, comienza activando solo las más importantes. También puedes respaldar
                     cualquiera al momento con el botón de su fila y agregar un identificador opcional, por ejemplo
-                    <strong>cierre-julio</strong>.</p>
+                    <strong>cierre-julio</strong>.</p>            </div>
+            <div class="card">
+                <div class="k">Recuerda</div>
+                <h3>Bases generales</h3>
+                <p>Debajo de las empresas están las <strong>bases de datos generales</strong> de cada sistema. Inclúyelas
+                    en tus respaldos: la recuperación de una instancia completa empieza restaurándolas.</p>
             </div>
         </div>
     </div>
@@ -467,9 +461,7 @@
             </div>
         </div>
         <p class="section-intro">En vez de hacer las copias a mano, dile a Custodia cuándo hacerlas y ella se encarga.
-            Elige una frecuencia semanal o mensual, los días y la hora.</p>
-
-        <figure class="shot"></figure>
+            Elige una frecuencia semanal o mensual, los días y la hora. Para empezar, presiona <strong>Programar</strong> en las <strong>Acciones rápidas</strong> de Inicio o en la sección <strong>Empresas</strong>.</p>
 
         <div class="grid">
             <div class="card">
@@ -481,15 +473,14 @@
             <div class="card">
                 <div class="k">Elige</div>
                 <h3>La hora</h3>
-                <p>Indica a qué hora hacerlo (Formato 24h). Se recomienda una hora en que nadie esté usando el sistema, como en la
+                <p>Indica a qué hora hacerlo, con <strong>a. m.</strong> o <strong>p. m.</strong> Se recomienda una hora en que nadie esté usando el sistema, como en la
                     madrugada.</p>
             </div>
             <div class="card">
                 <div class="k">Elige</div>
                 <h3>Las copias a conservar</h3>
                 <p>En el mismo horario eliges cuántos respaldos conservar <strong>en la nube</strong> y cuántos <strong>en
-                    este equipo</strong>; al superar cada límite se eliminan los más antiguos. Puedes usar números
-                    distintos si tu disco y tu OneDrive tienen espacios muy diferentes.</p>
+                    este equipo</strong>; al superar cada límite se eliminan los más antiguos. Puedes conservar hasta 15 en la nube y hasta 30 en este equipo, con números distintos si tu disco y tu OneDrive tienen espacios muy diferentes.</p>
             </div>
         </div>
 
@@ -497,6 +488,9 @@
             hacer el respaldo. El <strong>servicio en segundo plano</strong> de Custodia debe estar
             <strong>Activo</strong> (puedes verificarlo en la sección <strong>Más información</strong>); no hace falta
             que la ventana esté abierta.
+        </div>
+
+        <div class="note"><strong>¿Empresas sin automático?</strong> Si al guardar la programación global algunas empresas tienen el respaldo automático apagado, Custodia te pregunta si quieres <strong>activarlo en todas</strong> o <strong>mantener tu selección</strong>. Las que tienen un horario personalizado lo conservan en ambos casos.
         </div>
 
         <div class="note"><strong>Al guardar:</strong> la programación se aplica de inmediato y el próximo respaldo
@@ -522,15 +516,17 @@
         <ol class="ledger">
             <li>
                 <h3>Escribe los destinatarios</h3>
-                <p>En Configuración, agrega los correos separados por comas que deben receive los avisos.</p>
+                <p>En Configuración, agrega los correos separados por comas que deben recibir los avisos.</p>
             </li>
             <li>
                 <h3>Envía uno de prueba</h3>
-                <p>Presiona <strong>Correo de prueba</strong> para confirmar que llega correctamente.</p>
+                <p>Presiona <strong>Correo de prueba</strong> para confirmar que llega correctamente. Usa los destinatarios que ves en pantalla, aunque aún no los hayas guardado.</p>
+            </li>
+            <li>
+                <h3>Elige qué avisar</h3>
+                <p>En el horario de respaldo activas o desactivas los reportes por correo y eliges qué incluir: respaldos exitosos, errores y fallos, y advertencias.</p>
             </li>
         </ol>
-
-        <figure class="shot"></figure>
     </div>
 </section>
 
@@ -548,8 +544,6 @@
             Desde <strong>Inicio</strong>, usa la acción rápida <strong>Restaurar</strong>, elige el respaldo y
             confirma.</p>
 
-        <figure class="shot"></figure>
-
         <ol class="ledger">
             <li>
                 <h3>Presiona "Restaurar" en Inicio</h3>
@@ -564,8 +558,7 @@
             </li>
             <li>
                 <h3>Revisa y confirma</h3>
-                <p>Verifica la <strong>información a restaurar</strong> y confirma. Recuerda que restaurar reemplaza los
-                    datos actuales, así que revisa bien antes de continuar.</p>
+                <p>Verifica la <strong>información a restaurar</strong> y confirma. Si la empresa comparte documentos digitales (ADD) con otras, puedes marcar <strong>Restaurar solo esta empresa</strong> para no tocar el ADD ni las demás del grupo. Recuerda que restaurar reemplaza los datos actuales, así que revisa bien antes de continuar.</p>
             </li>
         </ol>
 
@@ -583,7 +576,7 @@
 
         <div class="note"><strong>¿Y la sección Archivos?</strong> En <strong>Archivos</strong> puedes consultar tus
             respaldos en la nube y locales, <strong>descargarlos</strong> a tu carpeta de respaldos, <strong>subir a la
-                nube</strong> un respaldo local o <strong>eliminarlos</strong>. Las subidas que fallan se reintentan
+                nube</strong> un respaldo local o <strong>eliminarlos</strong>. Con doble clic en un respaldo ves su detalle (empresa, sistema, fecha y contenido) con las mismas acciones, y <strong>Guardar como…</strong> lo copia a otra ubicación. Las subidas que fallan se reintentan
             solas al volver la conexión; el botón sirve para subir un respaldo al momento o regresar a la nube uno que
             ya no esté allí. Para restaurar uno, usa <strong>Restaurar</strong> desde Inicio.
         </div>
@@ -600,10 +593,7 @@
                 <h2 class="section-title">Revisar la Bitácora</h2>
             </div>
         </div>
-        <p class="section-intro">La <strong>Bitácora</strong> es el registro de todo lo que Custodia ha hecho: cada
-            respaldo, con su fecha, empresa y resultado. Úsala para confirmar que todo va bien de un vistazo.</p>
-
-        <figure class="shot"></figure>
+        <p class="section-intro">La <strong>Bitácora</strong> es el registro de todo lo que Custodia ha hecho: cada respaldo, con su fecha, empresa, tamaño, duración, resultado y estado de la subida a la nube. Úsala para confirmar que todo va bien de un vistazo.</p>
 
         <div class="grid">
             <div class="card">
@@ -614,8 +604,11 @@
             <div class="card">
                 <div class="k">Rojo</div>
                 <h3>Necesita atención</h3>
-                <p>Algo falló. Lee el mensaje y, si no lo resuelves, contacta a soporte.</p>
+                <p>Algo falló. Lee el mensaje y, si no lo resuelves, contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</p>
             </div>
+        </div>
+
+        <div class="note"><strong>Más detalle:</strong> haz <strong>doble clic</strong> en una operación (aquí o en las últimas operaciones de Inicio) para ver su línea de tiempo y un detalle técnico que puedes copiar para el <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>. Puedes filtrar por fechas y por estado (completados, en curso o en cola, con error) y descargar los registros filtrados como archivo de texto (TXT).
         </div>
 
         <div class="note"><strong>Sin estar pendiente:</strong> cuando un respaldo o una restauración termina, Custodia
@@ -644,7 +637,7 @@
             <summary>Perdí mi clave de cifrado, ¿qué hago?</summary>
             <p>La clave es indispensable para recuperar respaldos y no se puede regenerar para copias antiguas. Si aún
                 tienes acceso a Custodia, cópiala desde Configuración y guárdala. Si la perdiste, contacta a tu
-                administrador o a soporte cuanto antes.</p>
+                distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a> cuanto antes.</p>
         </details>
         <details>
             <summary>¿Puedo hacer un respaldo ahora mismo, sin esperar al horario?</summary>
@@ -666,6 +659,13 @@
             <summary>¿Puedo mover mi licencia a otra computadora?</summary>
             <p>Sí. Usa <strong>Quitar licencia</strong> en la sección Más información del equipo actual para liberar la
                 activación, y luego valida el mismo número de serie en el nuevo equipo.</p>
+        </details>        <details>
+            <summary>¿Cómo actualizo Custodia a una versión nueva?</summary>
+            <p>Entra a <strong>Más información</strong> y usa el botón <strong>Buscar actualización</strong> de la
+                información del sistema. Si hay una versión nueva, Custodia te muestra sus novedades y, al confirmar,
+                descarga el instalador, verifica que esté íntegro y lo instala solo: la aplicación se cierra y se abre
+                de nuevo al terminar. Si hay respaldos o restauraciones en curso se interrumpirán, así que conviene
+                esperar a que terminen.</p>
         </details>
         <details>
             <summary>La aplicación aparece bloqueada, ¿por qué?</summary>
@@ -781,8 +781,8 @@
             </svg>
             Custodia
         </div>
-        <p>by Mercasoft · Guía de usuario · Custodia 1.7</p>
-        <p class="footer-note">¿Necesitas ayuda que no está aquí? Contacta a tu administrador o a soporte.</p>
+        <p>by Mercasoft · Guía de usuario · Custodia 1.9</p>
+        <p class="footer-note">¿Necesitas ayuda que no está aquí? Contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</p>
     </div>
 </footer>
 </body>

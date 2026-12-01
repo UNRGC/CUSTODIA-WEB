@@ -242,9 +242,9 @@
             Para una introducción paso a paso, revisa la <a class="hero-link" href="../index.html">Guía de usuario</a>.
         </p>
         <div class="meta">
-            <span class="pill">Para Custodia 1.7</span>
-            <span class="pill">Versión del documento 1.4</span>
-            <span class="pill">Actualizado el 27 de julio de 2026</span>
+            <span class="pill">Para Custodia 1.9</span>
+            <span class="pill">Versión del documento 1.5</span>
+            <span class="pill">Actualizado el 1 de diciembre de 2026</span>
         </div>
     </div>
 </div>
@@ -320,6 +320,40 @@
                     seleccionada → la <strong>cifra</strong> con tu clave → la guarda en las carpetas locales → sube una
                     copia a la
                     nube (si está conectada) → registra el resultado en la Bitácora → envía el aviso por correo.</p>
+                <h3>Pantalla de Inicio</h3>
+                <p>Es la primera pantalla y resume el estado de la protección:</p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                        <tr>
+                            <th>Bloque</th>
+                            <th>Qué muestra</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>Estado de protección</strong></td>
+                            <td>Si tus empresas tienen respaldos automáticos programados o siguen desprotegidas.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Información general</strong></td>
+                            <td>Empresas detectadas (y cuántas están programadas), último respaldo exitoso y próximo respaldo programado.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Almacenamiento</strong></td>
+                            <td>Espacio usado en la nube (OneDrive) y en el disco local de respaldos.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Acciones rápidas</strong></td>
+                            <td><strong>Respaldar</strong>, <strong>Restaurar</strong>, <strong>Programar</strong> (horario global) y <strong>Calcular</strong> (espacio estimado en la nube).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Últimas operaciones</strong></td>
+                            <td>Las operaciones más recientes, con su estado. Haz doble clic en una para ver su detalle (ver §10).</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
                 <hr>
             </section>
 
@@ -389,6 +423,12 @@
                     <li>En los últimos 7 días muestra un aviso urgente e indica si vence <strong>hoy</strong> o <strong>mañana</strong>.
                     </li>
                 </ul>
+                <p>Además, Custodia envía un <strong>correo</strong> a los destinatarios de Configuración (ver §8):</p>
+                <ul>
+                    <li>Cuando faltan <strong>30, 7 y 1 día</strong> para el vencimiento (una sola vez por cada umbral).</li>
+                    <li>Cuando los <strong>respaldos automáticos se detienen</strong> porque la licencia no es utilizable; el recordatorio se repite cada 24 horas mientras siga así.</li>
+                    <li>Cuando el equipo lleva varios días sin poder <strong>validar la licencia en línea</strong> y la tolerancia sin conexión se está agotando.</li>
+                </ul>
                 <h3>Quitar licencia</h3>
                 <p>Usa <strong>Quitar licencia</strong> para <strong>liberar la activación de este equipo</strong> y
                     poder usar la licencia en
@@ -405,7 +445,7 @@
                 <blockquote>
                     <p><strong>Límite de activaciones:</strong> si al validar aparece &quot;Se alcanzó el límite de
                         activaciones&quot;, libera
-                        otro equipo con <strong>Quitar licencia</strong> o contacta a soporte.</p>
+                        otro equipo con <strong>Quitar licencia</strong> o contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</p>
                 </blockquote>
                 <hr>
             </section>
@@ -426,7 +466,19 @@
                         <tbody>
                         <tr>
                             <td><strong>Servidor</strong></td>
-                            <td>Dirección del servidor de base de datos (nombre o IP, e instancia si aplica).</td>
+                            <td>Dirección del servidor de base de datos (nombre o IP).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Puerto SQL</strong></td>
+                            <td>Puerto del servidor de base de datos (por defecto 1433).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Puerto ADD</strong></td>
+                            <td>Puerto del servidor de documentos digitales (ADD) de CONTPAQi (por defecto 9080).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Instancia</strong></td>
+                            <td>Dato técnico de la instalación del servidor de base de datos. Si no lo conoces, déjalo vacío o consúltalo con tu distribuidor.</td>
                         </tr>
                         <tr>
                             <td><strong>Usuario</strong></td>
@@ -450,6 +502,16 @@
                 <h3>Carpetas de respaldo</h3>
                 <p>Selecciona las carpetas locales donde se guardan las copias. Si no sabes cuáles usar, deja las
                     predeterminadas. Asegúrate de que tengan <strong>espacio suficiente</strong>.</p>
+                <ul>
+                    <li><strong>Respaldos ZIP:</strong> donde se guardan los respaldos de Custodia.</li>
+                    <li><strong>Respaldos SQL:</strong> carpeta de los respaldos de las bases de datos.</li>
+                    <li><strong>Respaldos ADD (documentos digitales):</strong> carpeta donde el servidor de documentos digitales deja sus respaldos.</li>
+                    <li><strong>Datos de Factura Electrónica:</strong> carpeta raíz de los datos de las empresas de Factura Electrónica.</li>
+                </ul>
+                <h3>Guardar y descartar</h3>
+                <p>Los cambios no se aplican hasta presionar <strong>Guardar</strong>; <strong>Descartar</strong> los revierte.
+                    Si sales de Configuración con cambios sin guardar, Custodia te lo advierte. El <strong>Correo de prueba</strong>
+                    usa los destinatarios escritos en pantalla aunque aún no los hayas guardado.</p>
                 <hr>
             </section>
 
@@ -485,9 +547,22 @@
                 <p>Lista de todas las empresas/bases de datos encontradas en tu servidor.</p>
                 <ul>
                     <li>Cada fila muestra <strong>Empresa</strong>, <strong>Base de datos</strong>,
-                        <strong>Tipo</strong>, <strong>Relacionadas</strong> (empresas que se respaldan juntas por
-                        compartir sus documentos digitales), <strong>Tamaño</strong>, <strong>Ruta de respaldo</strong>
+                        <strong>Sistema</strong>, <strong>Relacionadas</strong> (empresas que se respaldan juntas por
+                        compartir sus documentos digitales), <strong>Tamaño</strong>, <strong>Tamaño del respaldo</strong>
                         y los controles de programación (<strong>Personalizado</strong> y <strong>Automático</strong>).
+                    </li>
+                    <li>El <strong>Sistema</strong> se muestra con su nombre y color: <strong>Contabilidad y Bancos</strong>,
+                        <strong>Nóminas</strong>, <strong>Comercial Premium</strong> y <strong>Factura Electrónica</strong>.
+                        Puedes filtrar la lista por sistema.
+                    </li>
+                    <li>Con <strong>doble clic</strong> en una fila abres el <strong>detalle de la empresa</strong>: base de datos,
+                        sistema, RFC, empresas que comparten ADD, ruta de respaldo, tamaño del respaldo y tamaño total
+                        (antes de comprimir), con los botones <strong>Respaldar</strong>, <strong>Restaurar</strong> y
+                        <strong>Personalizar</strong>.
+                    </li>
+                    <li>En <strong>Bases de datos generales</strong> (catálogos de cada sistema) puedes incluirlas en los
+                        respaldos manuales y automáticos. Se necesitan para la <strong>recuperación de instancia
+                        completa</strong> (ver §9). También tienen su propio detalle con doble clic.
                     </li>
                     <li>Activa el interruptor <strong>Automático</strong> de las empresas que quieras incluir en la
                         programación global, o asígnales un horario <strong>Personalizado</strong> desde su fila. Las
@@ -565,7 +640,9 @@
             <section id="7-programacion-de-respaldos">
                 <div class="sec-head"><span class="idx">07</span>
                     <h2>Programación de respaldos</h2></div>
-                <p>Define cuándo se ejecutan los respaldos automáticos.</p>
+                <p>Define cuándo se ejecutan los respaldos automáticos. El horario <strong>global</strong> se abre con
+                    <strong>Programar</strong> en las Acciones rápidas de Inicio (o en Empresas); el
+                    <strong>personalizado</strong>, desde la fila o el detalle de una empresa.</p>
                 <div class="table-wrap">
                     <table>
                         <thead>
@@ -593,11 +670,11 @@
                         </tr>
                         <tr>
                             <td><strong>Hora</strong></td>
-                            <td>Hora de ejecución. Se recomienda una hora sin actividad (p. ej. de madrugada).</td>
+                            <td>Hora de ejecución, en formato de 12 horas con <strong>a. m.</strong> o <strong>p. m.</strong> Se recomienda una hora sin actividad (p. ej. de madrugada).</td>
                         </tr>
                         <tr>
                             <td><strong>Respaldos a conservar en la nube</strong></td>
-                            <td>Copias por empresa que se mantienen en OneDrive (1-10); al superar el límite se eliminan
+                            <td>Copias por empresa que se mantienen en OneDrive (1-15); al superar el límite se eliminan
                                 las más antiguas.
                             </td>
                         </tr>
@@ -610,6 +687,14 @@
                                 CONTPAQi <strong>nunca se tocan</strong>.
                             </td>
                         </tr>
+                        <tr>
+                            <td><strong>Activar este horario</strong></td>
+                            <td>Si lo desactivas, las bases de datos con este horario no se respaldan.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reportes por correo</strong></td>
+                            <td>Activa o desactiva los avisos por correo de este horario y elige los eventos a incluir: respaldos exitosos, errores y fallos, y advertencias (ver §8).</td>
+                        </tr>
                         </tbody>
                     </table>
                 </div>
@@ -618,6 +703,12 @@
                         respaldo aparece
                         en <strong>Inicio</strong>. Si no se puede guardar, Custodia muestra el error y conserva la
                         configuración anterior.</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong>Programación global con selección parcial:</strong> si al guardar algunas empresas tienen el
+                        respaldo automático desactivado, Custodia pregunta si quieres <strong>activarlo en todas</strong>
+                        o <strong>mantener tu selección</strong>. Las empresas con horario personalizado lo conservan en
+                        ambos casos.</p>
                 </blockquote>
                 <ul>
                     <li>Deja el <strong>equipo encendido</strong> a la hora programada.</li>
@@ -729,6 +820,8 @@
                         </tbody>
                     </table>
                 </div>
+                <p>Con <strong>doble clic</strong> en un respaldo abres su <strong>detalle</strong>: empresa, sistema,
+                    base de datos, fecha y contenido, con las mismas acciones de la lista.</p>
                 <h3>Acciones en Archivos</h3>
                 <div class="table-wrap">
                     <table>
@@ -754,6 +847,14 @@
                             <td><strong>Eliminar</strong></td>
                             <td>Elimina los respaldos seleccionados (de la nube o del equipo, según la lista).</td>
                         </tr>
+                        <tr>
+                            <td><strong>Guardar como…</strong></td>
+                            <td>Guarda una copia del respaldo en otra ubicación.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Abrir carpeta / Abrir en OneDrive</strong></td>
+                            <td>Abre la carpeta local de respaldos o el archivo en OneDrive.</td>
+                        </tr>
                         </tbody>
                     </table>
                 </div>
@@ -768,7 +869,7 @@
                         y, si no
                         hay copias locales, muestra las de la nube: se <strong>descargan automáticamente</strong> al
                         restaurar (el avance
-                        se ve en la Bitácora). También puedes usar <strong>Examinar archivo…</strong> para elegir un
+                        se ve en la Bitácora). Si la empresa comparte ADD con otras, puedes marcar <strong>Restaurar solo esta empresa</strong> para no tocar el ADD ni las demás del grupo. También puedes usar <strong>Examinar archivo…</strong> para elegir un
                         respaldo guardado
                         en otra ubicación.
                     </li>
@@ -846,13 +947,37 @@
                             <td><strong>Mensaje</strong></td>
                             <td>Detalle o motivo del error, si lo hubo.</td>
                         </tr>
+                        <tr>
+                            <td><strong>Tamaño</strong></td>
+                            <td>Tamaño del respaldo generado.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Duración</strong></td>
+                            <td>Cuánto tardó la operación.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nube</strong></td>
+                            <td>Estado de la subida a OneDrive; mientras sube, muestra su porcentaje de avance.</td>
+                        </tr>
                         </tbody>
                     </table>
                 </div>
+                <h3>Filtros, detalle y exportación</h3>
+                <ul>
+                    <li>Filtra por rango de fechas (<strong>Desde</strong> / <strong>Hasta</strong>) y por estado:
+                        <strong>Todos</strong>, <strong>Completados</strong>, <strong>En curso o en cola</strong> y
+                        <strong>Error</strong>. El <strong>Resumen</strong> cuenta las operaciones del rango.</li>
+                    <li>Con <strong>doble clic</strong> en una operación (aquí o en Últimas operaciones de Inicio) se abre su
+                        <strong>detalle</strong>: línea de tiempo y un <strong>detalle técnico para el <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a></strong> que puedes
+                        copiar con <strong>Copiar detalle</strong>.</li>
+                    <li><strong>Descargar</strong> guarda los registros filtrados como archivo de texto (TXT).</li>
+                    <li><strong>Eliminar registros</strong> borra los de un rango de fechas; por defecto guarda antes un TXT con lo
+                        eliminado y, si ese archivo no se puede generar, no borra nada.</li>
+                </ul>
                 <ul>
                     <li><strong>Verde (éxito):</strong> el respaldo se completó sin problemas.</li>
                     <li><strong>Rojo (error):</strong> algo falló. Lee el mensaje; si no lo resuelves, contacta a
-                        soporte.
+                        tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.
                     </li>
                 </ul>
                 <blockquote>
@@ -886,7 +1011,7 @@
                         </tr>
                         <tr>
                             <td><strong>No instalado</strong></td>
-                            <td>El servicio no está instalado; contacta a soporte.</td>
+                            <td>El servicio no está instalado; contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</td>
                         </tr>
                         <tr>
                             <td><strong>Cambiando de estado…</strong></td>
@@ -927,6 +1052,18 @@
                     <p>Custodia se abre con permisos de administrador (Windows pide la confirmación al abrirla), por lo
                         que estas acciones no vuelven a pedir permiso.</p>
                 </blockquote>
+                <h3>Buscar actualizaciones</h3>
+                <p>En <strong>Más información</strong>, el botón <strong>Buscar actualización</strong> de la información del
+                    sistema consulta si hay una versión nueva (también ahí ves la versión instalada y su fecha de lanzamiento).</p>
+                <ol>
+                    <li>Si ya tienes la última versión, Custodia lo indica.</li>
+                    <li>Si hay una nueva, muestra sus novedades y un enlace a <strong>Ver cambios completos o descargar
+                        manualmente</strong>. Si hay respaldos o restauraciones en curso, avisa que se interrumpirán.</li>
+                    <li>Al confirmar con <strong>Actualizar</strong>, descarga el instalador y <strong>verifica su
+                        integridad</strong>; si no coincide, no instala nada.</li>
+                    <li>El instalador detiene el servicio, reemplaza los archivos, lo vuelve a iniciar y reabre la aplicación,
+                        que se cierra mientras tanto.</li>
+                </ol>
                 <hr>
             </section>
 
@@ -994,11 +1131,11 @@
                         </tr>
                         <tr>
                             <td>La licencia fue revocada</td>
-                            <td>Contacta a soporte.</td>
+                            <td>Contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</td>
                         </tr>
                         <tr>
                             <td>La licencia está suspendida</td>
-                            <td>Contacta a soporte.</td>
+                            <td>Contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</td>
                         </tr>
                         <tr>
                             <td>La licencia aún no está vigente</td>
@@ -1010,7 +1147,7 @@
                         </tr>
                         <tr>
                             <td>Se alcanzó el límite de activaciones</td>
-                            <td>Libera un equipo con <strong>Quitar licencia</strong> o contacta a soporte.</td>
+                            <td>Libera un equipo con <strong>Quitar licencia</strong> o contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</td>
                         </tr>
                         <tr>
                             <td>Este equipo no tenía una activación registrada</td>
@@ -1063,6 +1200,12 @@
                             </td>
                         </tr>
                         <tr>
+                            <td><strong>&quot;No se pudo actualizar&quot;</strong></td>
+                            <td>Revisa tu conexión a internet y vuelve a intentarlo desde <strong>Más información</strong>. Si el
+                                error habla de verificación del archivo, no se instaló nada: usa el enlace de descarga manual
+                                del diálogo o contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</td>
+                        </tr>
+                        <tr>
                             <td><strong>La app está bloqueada</strong></td>
                             <td>No hay licencia válida vigente. Valida una licencia en <strong>Más información</strong>.
                             </td>
@@ -1094,7 +1237,7 @@
                     (hasta 24 horas después de la hora original).</p>
                 <p><strong>Perdí mi clave de cifrado, ¿qué hago?</strong>
                     La clave es indispensable y no se puede regenerar para copias antiguas. Si aún tienes acceso a
-                    Custodia, cópiala desde Configuración. Si la perdiste, contacta a tu administrador o a soporte.</p>
+                    Custodia, cópiala desde Configuración. Si la perdiste, contacta a tu distribuidor o al <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</p>
                 <p><strong>¿Puedo hacer un respaldo ahora mismo, sin esperar al horario?</strong>
                     Sí, puedes iniciar un respaldo manual en cualquier momento. Si ya hay otro respaldo en curso,
                     Custodia evita iniciar uno simultáneo y te pide esperar a que termine.</p>
@@ -1106,6 +1249,8 @@
                     la misma cuenta de OneDrive y usa <strong>Recuperar instancia completa</strong> con tu clave de
                     cifrado: los
                     respaldos se descargan y se restauran solos (§9).</p>
+                <p><strong>¿Cómo actualizo Custodia?</strong>
+                    Desde <strong>Más información</strong> con el botón <strong>Buscar actualización</strong> (ver §11).</p>
                 <p><strong>¿Puedo mover mi licencia a otra computadora?</strong>
                     Sí. Usa <strong>Quitar licencia</strong> en el equipo actual para liberarla y luego valídala en el
                     nuevo equipo.</p>
@@ -1153,6 +1298,14 @@
                             <td>Almacenamiento remoto (OneDrive) de una copia de los respaldos.</td>
                         </tr>
                         <tr>
+                            <td><strong>Sistema</strong></td>
+                            <td>Producto CONTPAQi al que pertenece una empresa: Contabilidad y Bancos, Nóminas, Comercial Premium o Factura Electrónica.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ADD</strong></td>
+                            <td>Documentos digitales de CONTPAQi. Las empresas que los comparten se respaldan juntas.</td>
+                        </tr>
+                        <tr>
                             <td><strong>Retención</strong></td>
                             <td>Número de copias que se conservan (en la nube y en este equipo, cada uno con su propio
                                 límite) antes de borrar las más antiguas.
@@ -1162,8 +1315,8 @@
                     </table>
                 </div>
                 <hr>
-                <p><em>Custodia by Mercasoft — ¿Necesitas ayuda que no está aquí? Contacta a tu administrador o a
-                    soporte técnico.</em></p>
+                <p><em>Custodia by Mercasoft — ¿Necesitas ayuda que no está aquí? Contacta a tu distribuidor o al
+                    <a href="mailto:contacto@simercasoft.com.mx">soporte técnico</a>.</em></p>
             </section>
         </article>
     </div>
@@ -1275,7 +1428,7 @@
             </svg>
             Custodia
         </div>
-        <p>by Mercasoft · Manual de referencia · Custodia 1.7</p>
+        <p>by Mercasoft · Manual de referencia · Custodia 1.9</p>
         <p class="footer-note">¿Necesitas una guía paso a paso? Consulta la Guía de usuario.</p>
     </div>
 </footer>
